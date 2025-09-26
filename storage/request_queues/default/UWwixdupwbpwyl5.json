@@ -1,0 +1,19 @@
+{
+  "id": "UWwixdupwbpwyl5",
+  "unique_key": "https://chatgpt.com",
+  "order_no": "1758870495276.518000",
+  "handled_at": null,
+  "request": {
+    "url": "https://chatgpt.com",
+    "method": "GET",
+    "headers": {},
+    "payload": null,
+    "user_data": {},
+    "retry_count": 0,
+    "no_retry": false,
+    "loaded_url": null,
+    "handled_at": null,
+    "unique_key": "https://chatgpt.com",
+    "id": "UWwixdupwbpwyl5"
+  }
+}
